@@ -1,0 +1,41 @@
+[
+    {
+        "id": "472a4a8d-4049-4c9d-a362-925792a9ea4c",
+        "name": "John",
+        "age": 20,
+        "Vitals": [
+            {
+                "water": 69.0,
+                "steps": 792.0,
+                "calories": 722.0,
+                "sleep": 7.0
+            }
+        ]
+    },
+    {
+        "id": "b85c7150-dd40-4140-b6e2-d868ecc698fb",
+        "name": "Doe",
+        "age": 37,
+        "Vitals": [
+            {
+                "water": 793.0,
+                "steps": 82.0,
+                "calories": 839.0,
+                "sleep": 9.0
+            }
+        ]
+    },
+    {
+        "id": "d180a0e7-338a-4e47-b6d8-ab6113602130",
+        "name": "Abi",
+        "age": 27,
+        "Vitals": [
+            {
+                "water": 7393.0,
+                "steps": 73.0,
+                "calories": 73.0,
+                "sleep": 92.0
+            }
+        ]
+    }
+]
